@@ -1,4 +1,4 @@
-liobMDesktop Applications
+Desktop Applications
 - Console Apps, Windows forms/WPF
 
 Web applications
@@ -6,7 +6,8 @@ Web applications
 - Web API - receives data from client and process
 
 Mobile applications
-
+- Eg. Swiggy , Uber
+- They depend on Web API applications to send and receive data from the server
 
 Cloud applications
 - web site, web api 
